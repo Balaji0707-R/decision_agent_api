@@ -1,0 +1,373 @@
+
+[2026-02-17 10:30:19.648757] INPUT
+Should we use FastAPI or Django for scalable AI backend?
+
+[2026-02-17 10:30:19.649433] PLANNING - OPTIONS
+['FastAPI', 'Django for scalable AI backend']
+
+[2026-02-17 10:30:19.649853] PLANNING - CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:30:35.901568] EVALUATION RAW OUTPUT - FastAPI
+ {
+  "pros": ["excellent performance", "high scalability", "exceptional development speed", "growing ecosystem", "low operational complexity"],
+  "cons": ["limited community support compared to Django"],
+  "scores": {
+    "performance": 9,
+    "scalability": 8,
+    "development_speed": 10,
+    "ecosystem": 7,
+    "operational_complexity": 5,
+    "community_support": 6
+  }
+}
+
+[2026-02-17 10:30:35.902863] SCORING - FastAPI
+Scores: {'performance': 9, 'scalability': 8, 'development_speed': 10, 'ecosystem': 7, 'operational_complexity': 5, 'community_support': 6}, Total: 7.9
+
+[2026-02-17 10:30:42.178415] EVALUATION RAW OUTPUT - Django for scalable AI backend
+ {
+  "pros": ["Well-established ecosystem", "Large community support"],
+  "cons": ["Lower performance compared to FastAPI", "Less optimized for API development"],
+  "scores": {
+    "performance": 3,
+    "scalability": 7,
+    "development_speed": 8,
+    "ecosystem": 9,
+    "operational_complexity": 5,
+    "community_support": 10
+  }
+}
+
+[2026-02-17 10:30:42.178890] SCORING - Django for scalable AI backend
+Scores: {'performance': 3, 'scalability': 7, 'development_speed': 8, 'ecosystem': 9, 'operational_complexity': 5, 'community_support': 10}, Total: 6.55
+
+[2026-02-17 10:30:42.179412] FINAL DECISION
+Selected: FastAPI with score 7.9
+
+[2026-02-17 10:37:09.283582] INPUT
+Should we use FastAPI or Django for scalable AI backend?
+
+[2026-02-17 10:37:09.284833] PLANNING - RAW PROBLEM
+Should we use FastAPI or Django for scalable AI backend?
+
+[2026-02-17 10:37:09.286147] PLANNING - EXTRACTED OPTIONS
+['Fastapi', 'Django']
+
+[2026-02-17 10:37:09.286848] PLANNING - GENERATED CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:37:09.287225] PLANNING - OPTIONS
+['Fastapi', 'Django']
+
+[2026-02-17 10:37:09.287575] PLANNING - CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:37:25.101263] EVALUATION RAW OUTPUT - Fastapi
+ {
+  "pros": ["excellent performance", "high scalability", "rapid development speed", "growing ecosystem", "lower operational complexity"],
+  "cons": ["less mature than Django", "fewer built-in features for AI and ML"],
+  "scores": {
+    "performance": 9,
+    "scalability": 8,
+    "development_speed": 10,
+    "ecosystem": 7,
+    "operational_complexity": 6,
+    "community_support": 6
+  }
+}
+
+[2026-02-17 10:37:25.102676] SCORING - Fastapi
+Scores: {'performance': 9, 'scalability': 8, 'development_speed': 10, 'ecosystem': 7, 'operational_complexity': 6, 'community_support': 6}, Total: 8.0
+
+[2026-02-17 10:37:31.776043] EVALUATION RAW OUTPUT - Django
+ {
+  "pros": ["established ecosystem", "large community support"],
+  "cons": ["potentially slower performance compared to FastAPI", "less optimized for ASGI/WebSockets", "higher operational complexity"],
+  "scores": {
+    "performance": 5,
+    "scalability": 7,
+    "development_speed": 8,
+    "ecosystem": 9,
+    "operational_complexity": 6,
+    "community_support": 10
+  }
+}
+
+[2026-02-17 10:37:31.776586] SCORING - Django
+Scores: {'performance': 5, 'scalability': 7, 'development_speed': 8, 'ecosystem': 9, 'operational_complexity': 6, 'community_support': 10}, Total: 7.15
+
+[2026-02-17 10:37:31.777028] FINAL DECISION
+Selected: Fastapi with score 8.0
+
+[2026-02-17 10:38:30.219110] INPUT
+Should we choose MySQL or PostgreSQL?
+
+[2026-02-17 10:38:30.219718] PLANNING - RAW PROBLEM
+Should we choose MySQL or PostgreSQL?
+
+[2026-02-17 10:38:30.220454] PLANNING - EXTRACTED OPTIONS
+['Mysql', 'Postgresql']
+
+[2026-02-17 10:38:30.220852] PLANNING - GENERATED CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:38:30.221255] PLANNING - OPTIONS
+['Mysql', 'Postgresql']
+
+[2026-02-17 10:38:30.222010] PLANNING - CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:38:37.294971] EVALUATION RAW OUTPUT - Mysql
+ {
+  "pros": ["excellent performance", "wide usage in web applications"],
+  "cons": ["limited transactional capabilities", "smaller ecosystem compared to PostgreSQL"],
+  "scores": {
+    "performance": 8,
+    "scalability": 6,
+    "development_speed": 7,
+    "ecosystem": 5,
+    "operational_complexity": 4,
+    "community_support": 9
+  }
+}
+
+[2026-02-17 10:38:37.295555] SCORING - Mysql
+Scores: {'performance': 8, 'scalability': 6, 'development_speed': 7, 'ecosystem': 5, 'operational_complexity': 4, 'community_support': 9}, Total: 6.6
+
+[2026-02-17 10:38:43.549111] EVALUATION RAW OUTPUT - Postgresql
+ {
+  "pros": ["excellent scalability", "rich ecosystem"],
+  "cons": ["potentially slower development speed compared to MySQL", "higher operational complexity"],
+  "scores": {
+    "performance": 7,
+    "scalability": 9,
+    "development_speed": 6,
+    "ecosystem": 8,
+    "operational_complexity": 7,
+    "community_support": 9
+  }
+}
+
+[2026-02-17 10:38:43.549588] SCORING - Postgresql
+Scores: {'performance': 7, 'scalability': 9, 'development_speed': 6, 'ecosystem': 8, 'operational_complexity': 7, 'community_support': 9}, Total: 7.7
+
+[2026-02-17 10:38:43.550011] FINAL DECISION
+Selected: Postgresql with score 7.7
+
+[2026-02-17 10:39:31.238033] INPUT
+Should we self-host LLM or use OpenAI API?
+
+[2026-02-17 10:39:31.238733] PLANNING - RAW PROBLEM
+Should we self-host LLM or use OpenAI API?
+
+[2026-02-17 10:39:31.239447] PLANNING - EXTRACTED OPTIONS (Fallback)
+['Llm', 'Use Openai Api']
+
+[2026-02-17 10:39:31.240103] PLANNING - GENERATED CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:39:31.240519] PLANNING - OPTIONS
+['Llm', 'Use Openai Api']
+
+[2026-02-17 10:39:31.240981] PLANNING - CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:39:38.445020] EVALUATION RAW OUTPUT - Llm
+ {
+  "pros": ["High customization", "Potential for better performance control"],
+  "cons": ["Requires significant development resources", "Operational complexity due to self-hosting"],
+  "scores": {
+    "performance": 8,
+    "scalability": 7,
+    "development_speed": 5,
+    "ecosystem": 3,
+    "operational_complexity": 9,
+    "community_support": 2
+  }
+}
+
+[2026-02-17 10:39:38.445630] SCORING - Llm
+Scores: {'performance': 8, 'scalability': 7, 'development_speed': 5, 'ecosystem': 3, 'operational_complexity': 9, 'community_support': 2}, Total: 6.05
+
+[2026-02-17 10:39:45.489217] EVALUATION RAW OUTPUT - Use Openai Api
+ {
+  "pros": ["High performance", "Direct API integration", "Well-documented", "Active community support"],
+  "cons": ["Paid service", "Limited model customization", "Scalability might be an issue for large projects", "Operational complexity due to external dependency"],
+  "scores": {
+    "performance": 9,
+    "scalability": 7,
+    "development_speed": 8,
+    "ecosystem": 9,
+    "operational_complexity": 6,
+    "community_support": 9
+  }
+}
+
+[2026-02-17 10:39:45.489790] SCORING - Use Openai Api
+Scores: {'performance': 9, 'scalability': 7, 'development_speed': 8, 'ecosystem': 9, 'operational_complexity': 6, 'community_support': 9}, Total: 8.05
+
+[2026-02-17 10:39:45.490195] FINAL DECISION
+Selected: Use Openai Api with score 8.05
+
+[2026-02-17 10:46:21.378468] INPUT
+Should we self-host LLM or use OpenAI API?
+
+[2026-02-17 10:46:21.379107] PLANNING - RAW PROBLEM
+Should we self-host LLM or use OpenAI API?
+
+[2026-02-17 10:46:21.380005] PLANNING - EXTRACTED OPTIONS (Fallback)
+['LLM', 'use OpenAI API']
+
+[2026-02-17 10:46:21.380461] PLANNING - GENERATED CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:46:21.380994] PLANNING - OPTIONS
+['LLM', 'use OpenAI API']
+
+[2026-02-17 10:46:21.381490] PLANNING - CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:46:35.648376] EVALUATION RAW OUTPUT - LLM
+ {
+  "pros": ["excellent customization", "potential for higher accuracy with specific use cases"],
+  "cons": ["requires self-hosting infrastructure", "ongoing maintenance and updates"],
+  "scores": {
+    "performance": 8,
+    "scalability": 7,
+    "development_speed": 5,
+    "ecosystem": 6,
+    "operational_complexity": 9,
+    "community_support": 4
+  }
+}
+
+[2026-02-17 10:46:35.649830] SCORING - LLM
+Scores: {'performance': 8, 'scalability': 7, 'development_speed': 5, 'ecosystem': 6, 'operational_complexity': 9, 'community_support': 4}, Total: 6.7
+
+[2026-02-17 10:46:45.307945] EVALUATION RAW OUTPUT - use OpenAI API
+ {
+  "pros": ["immediate usage", "pre-built models"],
+  "cons": ["potential cost", "limited customization"],
+  "scores": {
+    "performance": 8,
+    "scalability": 9,
+    "development_speed": 10,
+    "ecosystem": 6,
+    "operational_complexity": 2,
+    "community_support": 7
+  }
+}
+
+{
+  "pros": ["customization", "long-term control"],
+  "cons": ["setup time", "maintenance required"],
+  "scores": {
+    "performance": 7,
+    "scalability": 8,
+    "development_speed": 2,
+    "ecosystem": 4,
+    "operational_complexity": 9,
+    "community_support": 5
+  }
+}
+
+[2026-02-17 10:50:25.453313] INPUT
+Should we self-host LLM or use OpenAI API?
+
+[2026-02-17 10:50:25.453896] PLANNING - RAW PROBLEM
+Should we self-host LLM or use OpenAI API?
+
+[2026-02-17 10:50:25.454669] PLANNING - EXTRACTED OPTIONS (Fallback)
+['Llm', 'Use Openai Api']
+
+[2026-02-17 10:50:25.455031] PLANNING - GENERATED CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:50:25.455366] PLANNING - OPTIONS
+['Llm', 'Use Openai Api']
+
+[2026-02-17 10:50:25.455710] PLANNING - CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:50:36.559804] EVALUATION RAW OUTPUT - Llm
+ {
+  "pros": ["High performance", "Customizable to specific needs"],
+  "cons": ["Requires in-house infrastructure", "Scalability may need additional resources"],
+  "scores": {
+    "performance": 9,
+    "scalability": 6,
+    "development_speed": 7,
+    "ecosystem": 5,
+    "operational_complexity": 8,
+    "community_support": 3
+  }
+}
+
+{
+  "pros": ["Easy to implement", "Scalable with demand", "No need for in-house infrastructure"],
+  "cons": ["Less customization options", "Potential cost for usage"],
+  "scores": {
+    "performance": 8,
+    "scalability": 9,
+    "development_speed": 9,
+    "ecosystem": 7,
+    "operational_complexity": 1,
+    "community_support": 9
+  }
+}
+
+[2026-02-17 10:54:21.647339] INPUT
+Should we self-host LLM or use OpenAI API?
+
+[2026-02-17 10:54:21.647847] PLANNING - RAW PROBLEM
+Should we self-host LLM or use OpenAI API?
+
+[2026-02-17 10:54:21.648591] PLANNING - EXTRACTED OPTIONS (Fallback)
+['Llm', 'Use Openai Api']
+
+[2026-02-17 10:54:21.649004] PLANNING - GENERATED CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:54:21.649320] PLANNING - OPTIONS
+['Llm', 'Use Openai Api']
+
+[2026-02-17 10:54:21.649779] PLANNING - CRITERIA
+[{'name': 'performance', 'weight': 0.25}, {'name': 'scalability', 'weight': 0.25}, {'name': 'development_speed', 'weight': 0.15}, {'name': 'ecosystem', 'weight': 0.15}, {'name': 'operational_complexity', 'weight': 0.1}, {'name': 'community_support', 'weight': 0.1}]
+
+[2026-02-17 10:54:28.758956] EVALUATION RAW OUTPUT - Llm
+ {
+  "pros": ["High customization", "Possible performance improvement"],
+  "cons": ["Requires substantial resources for setup and maintenance", "Limited scalability compared to API"],
+  "scores": {
+    "performance": 8,
+    "scalability": 3,
+    "development_speed": 6,
+    "ecosystem": 4,
+    "operational_complexity": 7,
+    "community_support": 2
+  }
+}
+
+[2026-02-17 10:54:28.759725] SCORING - Llm
+Scores: {'performance': 8, 'scalability': 3, 'development_speed': 6, 'ecosystem': 4, 'operational_complexity': 7, 'community_support': 2}, Total: 5.15
+
+[2026-02-17 10:54:34.910273] EVALUATION RAW OUTPUT - Use Openai Api
+ {
+  "pros": ["High performance", "Ease of integration"],
+  "cons": ["Limited scalability options", "Potential cost considerations"],
+  "scores": {
+    "performance": 9,
+    "scalability": 5,
+    "development_speed": 8,
+    "ecosystem": 7,
+    "operational_complexity": 3,
+    "community_support": 6
+  }
+}
+
+[2026-02-17 10:54:34.910849] SCORING - Use Openai Api
+Scores: {'performance': 9, 'scalability': 5, 'development_speed': 8, 'ecosystem': 7, 'operational_complexity': 3, 'community_support': 6}, Total: 6.65
+
+[2026-02-17 10:54:34.911279] FINAL DECISION
+Selected: Use Openai Api with score 6.65
